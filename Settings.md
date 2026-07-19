@@ -26,7 +26,9 @@
 SlothClash ships **upstream-parity DNS defaults** so lookups keep working on hostile networks:
 
 - **fake-ip** mode with a sensible fake-ip-filter (captive-portal / NTP / `*.lan` resolve for real).
-- **respect-rules off** and **IPv6 following the top-level `ipv6` flag** — avoids DNS deadlocks and broken IPv6 dials on IPv4-only networks.
+- **Smart DNS fallback** (off by default) — when on, proxied domains resolve *through the proxy*, so your ISP neither sees nor can poison those lookups; direct domains stay local.
+- **Enable IPv6 DNS** (off by default) — off avoids broken IPv6 dials on IPv4-only networks. On, a v6 fake-ip pool is configured automatically so AAAA lookups actually resolve.
+- **Allow LAN binding** (off by default) — off keeps the proxy on localhost. On, other devices in your network can use this machine as a proxy; a loopback `bind-address` from the profile is rewritten so it really works.
 - A **plain-UDP resolver** is included alongside DoH/DoT, so DNS survives networks that block encrypted DNS ports.
 
 You can still override the `dns:` block per profile if you know what you need.

@@ -26,7 +26,9 @@
 SlothClash 提供**与上游对齐的 DNS 默认值**，让解析在恶劣网络下也能工作：
 
 - **fake-ip** 模式，配合合理的 fake-ip-filter（强制门户 / NTP / `*.lan` 会真实解析）。
-- **关闭 respect-rules**，且 **DNS 的 IPv6 跟随顶层 `ipv6` 开关**——避免 DNS 死锁以及在无 IPv6 网络上的错误 IPv6 拨号。
+- **Smart DNS fallback**（默认关闭）——开启后，走代理的域名将*通过代理*解析，运营商既看不到也无法污染这些查询；直连域名仍在本地解析。
+- **Enable IPv6 DNS**（默认关闭）——关闭可避免在无 IPv6 网络上的错误拨号。开启后会自动配置 v6 fake-ip 池，使 AAAA 查询能够真正解析。
+- **Allow LAN binding**（默认关闭）——关闭时代理仅监听 localhost。开启后局域网内其他设备可通过本机代理；配置中的 loopback `bind-address` 会被改写，否则不会生效。
 - 在 DoH/DoT 之外还包含一个 **plain-UDP 解析器**，因此在封锁加密 DNS 端口的网络中 DNS 仍可用。
 
 如果你清楚需求，仍可在配置文件中覆盖 `dns:` 块。
