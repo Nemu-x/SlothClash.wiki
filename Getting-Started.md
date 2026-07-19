@@ -8,8 +8,8 @@ Grab the latest build from the [downloads page](https://nemu-x.github.io/SlothCl
 
 ### Windows
 - Download the **Installer** — `x64` for almost every PC, `ARM64` only for Snapdragon / Surface Pro X.
-- Run it. On first launch SlothClash installs a small **helper service** (needed for TUN) — approve the UAC prompt.
-- If Windows prompts for the **Visual C++ runtime**, let it install.
+- Run it. The installer also pulls in the **Visual C++ runtime** automatically if your system lacks it — silently, no prompt.
+- The first time you enable **TUN** (or from **Settings → Install service**), SlothClash installs a small **helper service** and asks for UAC. It lands next to the app in `Program Files`, and only that one-time approval needs admin — everyday use does not.
 
 ### macOS
 - Download the `.dmg` — **Apple Silicon** for M1/M2/M3/M4 Macs, **Intel** for 2019-and-older Macs.
@@ -53,11 +53,11 @@ To disconnect, toggle it off.
 
 | Screen | What it shows |
 |---|---|
-| **Home / Dashboard** | Connect toggle, live ↓/↑ speed, active profile, current node |
+| **Home / Dashboard** | Connect toggle, live ↓/↑ speed, active profile, current node. If your provider brands the app, a button here opens their info and links |
 | **Proxies** | Groups and nodes — pick a server, health-check latency |
 | **Connections** | Live connections with the **exit node** and its **country flag** |
 | **Profiles** | Your subscriptions — add, update, activate |
-| **Settings** | Mode, TUN stack, DNS, autostart, theme |
+| **Settings** | Mode, TUN stack, DNS, autostart, theme, accent colour, LAN / IPv6-DNS / Smart-DNS toggles |
 
 ## Next steps
 
