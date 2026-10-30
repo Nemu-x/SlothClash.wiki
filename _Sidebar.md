@@ -6,6 +6,7 @@
 - [Getting Started](Getting-Started)
 - [Profiles & Nodes](Profiles-and-Nodes)
 - [Routing & Rules](Routing-and-Rules)
+- [Desync](Desync)
 - [Settings](Settings)
 - [Deep Links](Deep-Links)
 - [Encrypted Subscriptions](Encrypted-Subscriptions)
@@ -16,3 +17,4 @@
 
 **🏢 For Operators**
 - [Branding](Branding)
+- [Subscription Headers](Subscription-Headers)

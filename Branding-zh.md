@@ -121,3 +121,7 @@ location /sub/ {
 ## 📱 Android（ClashFest）
 
 Android 客户端使用相同的语法，但位于**独立**的命名空间——`X-Brand-*`，开关为 `X-Branding-Enabled`。两个命名空间刻意互不重叠，以免为一个平台定制时影响另一个；如需同时定制，请发送两套响应头。
+
+## 🔗 另请参阅
+
+- [订阅头](Subscription-Headers-zh) — 客户端发送和读取的所有头，包括 Desync 控制（`X-Desync-Desktop-Mode`）。

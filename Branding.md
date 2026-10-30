@@ -121,3 +121,7 @@ If nothing changes: the subscription must be `https://`, the gate header must be
 ## 📱 Android (ClashFest)
 
 The Android client uses the same grammar under a **separate** namespace — `X-Brand-*` with the `X-Branding-Enabled` gate. The namespaces are deliberately disjoint so branding one platform never restyles the other; to brand both, send both sets.
+
+## 🔗 See also
+
+- [Subscription Headers](Subscription-Headers) — every header the client sends and reads, including Desync control (`X-Desync-Desktop-Mode`).
