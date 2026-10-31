@@ -6,6 +6,8 @@
 
 It finds a working strategy by itself: each service is tested in the background, the first strategy that passes is applied and remembered for this network, and it is checked again periodically.
 
+> 🧪 **Experimental.** Desync is new: it may not work on every network, and its options can still change between releases. The app marks it *Experimental* next to the Desync title.
+
 > Desync cannot help when a server's **IP address** is blocked, or when the network freezes connections to a whole hosting range. Then no strategy passes and SlothClash says so honestly instead of pretending it works.
 
 ---

@@ -10,7 +10,7 @@ Everything SlothClash **sends** with a subscription request, and every **respons
 
 | Header | Value |
 |---|---|
-| `User-Agent` | `clash.meta/v<core> SlothClash/<app> (<features>)`, e.g. `clash.meta/v1.19.33 SlothClash/0.10.0 (xdrive; chain; desync-outbound; transfer-test)` |
+| `User-Agent` | `clash.meta/v<core> SlothClash/<app> (<features>)`, e.g. `clash.meta/v1.19.33 SlothClash/0.10.0 (xdrive; chain; mldsa65; pin-list; ech-xray; desync; desync-udp; desync-auto; desync-outbound; transfer-test)` |
 | `x-hwid` | Stable device ID. Sent unless the user turned off **Settings → Send HWID with subscription requests** |
 | `x-device-os` | `windows`, `darwin` or `linux` |
 | `x-ver-os` | OS version |

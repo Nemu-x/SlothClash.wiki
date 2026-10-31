@@ -10,7 +10,7 @@ SlothClash 在订阅请求中**发送**的全部内容，以及它读取的所�
 
 | 请求头 | 值 |
 |---|---|
-| `User-Agent` | `clash.meta/v<内核> SlothClash/<版本> (<功能>)`，例如 `clash.meta/v1.19.33 SlothClash/0.10.0 (xdrive; chain; desync-outbound; transfer-test)` |
+| `User-Agent` | `clash.meta/v<内核> SlothClash/<版本> (<功能>)`，例如 `clash.meta/v1.19.33 SlothClash/0.10.0 (xdrive; chain; mldsa65; pin-list; ech-xray; desync; desync-udp; desync-auto; desync-outbound; transfer-test)` |
 | `x-hwid` | 稳定的设备 ID。除非用户关闭了 **设置 → 在订阅请求中携带 HWID**，否则发送 |
 | `x-device-os` | `windows`、`darwin` 或 `linux` |
 | `x-ver-os` | 系统版本 |

@@ -10,7 +10,7 @@
 
 | Заголовок | Значение |
 |---|---|
-| `User-Agent` | `clash.meta/v<ядро> SlothClash/<версия> (<фичи>)`, например `clash.meta/v1.19.33 SlothClash/0.10.0 (xdrive; chain; desync-outbound; transfer-test)` |
+| `User-Agent` | `clash.meta/v<ядро> SlothClash/<версия> (<фичи>)`, например `clash.meta/v1.19.33 SlothClash/0.10.0 (xdrive; chain; mldsa65; pin-list; ech-xray; desync; desync-udp; desync-auto; desync-outbound; transfer-test)` |
 | `x-hwid` | Стабильный ID устройства. Отправляется, если пользователь не выключил **Настройки → Отправлять HWID в запросах подписки** |
 | `x-device-os` | `windows`, `darwin` или `linux` |
 | `x-ver-os` | Версия ОС |
